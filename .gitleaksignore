@@ -1,0 +1,4 @@
+# False positives only — every entry must be a public, non-secret value, with a comment saying why.
+# Format: <commit>:<file>:<rule>:<line>  (the fingerprint gitleaks prints)
+#         <path>:secret-file:0           (a credential-looking file that is safe)
+#         <path>:seed-phrase:0           (a seed-phrase test fixture)
